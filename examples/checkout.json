@@ -1,0 +1,15 @@
+{
+  "regions": [
+    {"id":"header","elements":["skip-link","basket"]},
+    {"id":"checkout","elements":["address","delivery","apply-coupon","submit"]}
+  ],
+  "trace": [
+    {"region":"header","element":"skip-link"},
+    {"region":"header","element":"basket"},
+    {"region":"checkout","element":"delivery"},
+    {"region":"checkout","element":"address"},
+    {"region":"checkout","element":"address"},
+    {"region":"checkout","element":"hidden-preview"},
+    {"region":"header","element":"submit"}
+  ]
+}
